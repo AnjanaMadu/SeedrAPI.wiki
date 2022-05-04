@@ -16,7 +16,3 @@ seedr = SeedrAPI(email="someone@example.com", password="1234")
 output = seedr.add_torrent("magnet:?xt=urn:btih:xxxxxxxxxxxxxxxx")
 print(output)
 ```
-
-## Support
-* Open a [issue](https://github.com/AnjanaMadu/SeedrAPI/issues)
-* Contact developer @ [telegram](https://t.me/anjana_ma)
