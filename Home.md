@@ -4,6 +4,11 @@ Welcome to SeedrAPI wiki. This space is for community and usage information that
 ## Documentation
 Please go to [Docs](https://github.com/AnjanaMadu/SeedrAPI/wiki/Docs) section
 
+## Installation
+```bash
+pip install seedr
+```
+
 ## Usage
 ```python
 # Import the lib
